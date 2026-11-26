@@ -1,4 +1,4 @@
-package com.example.ia_cs.dataTransferObjects;
+package com.example.ia_cs.dataTransferObjects.AppointmentControllerDTOs;
 
 import lombok.Getter;
 import lombok.Setter;

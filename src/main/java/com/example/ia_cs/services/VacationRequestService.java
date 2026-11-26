@@ -1,6 +1,6 @@
 package com.example.ia_cs.services;
 
-import com.example.ia_cs.dataTransferObjects.RescheduledAppointmentDTO;
+import com.example.ia_cs.dataTransferObjects.AppointmentControllerDTOs.RescheduledAppointmentDTO;
 import com.example.ia_cs.dataTransferObjects.VacationRequestControllerDTOs.EvaluateVacationRequestDTO;
 import com.example.ia_cs.dataTransferObjects.VacationRequestControllerDTOs.CreateVacationRequestDTO;
 import com.example.ia_cs.entities.*;

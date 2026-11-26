@@ -3,7 +3,7 @@ package com.example.ia_cs.services;
 import com.example.ia_cs.dataTransferObjects.AppointmentControllerDTOs.CancelAppointmentRequestDTO;
 import com.example.ia_cs.dataTransferObjects.AppointmentControllerDTOs.CreateAppointmentRequestDTO;
 import com.example.ia_cs.dataTransferObjects.AppointmentControllerDTOs.ChangeAppointmentRequestDTO;
-import com.example.ia_cs.dataTransferObjects.PeriodicUpdateDTOs.RescheduledAppointmentDTO;
+import com.example.ia_cs.dataTransferObjects.RescheduledAppointmentDTO;
 import com.example.ia_cs.entities.*;
 import com.example.ia_cs.repositories.*;
 import org.springframework.stereotype.Service;
